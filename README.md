@@ -1,5 +1,7 @@
 # QIS Instruction Simulator & Debugger
 
+[![CI](https://github.com/yuhang997613/qis-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/yuhang997613/qis-simulator/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Cycle-level simulators, a GDB-style debugger, a disassembler and performance
 counters for the **QIS** instruction set (quantum / wavefield / MoE / tunnelling
 opcodes). Pure Python, no build step, runs from a checkout.
