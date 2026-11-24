@@ -1,0 +1,115 @@
+{
+ "repo": "qis-simulator",
+ "source": "WeaveSummer monorepo",
+ "source_commit": "a68ec4a0ce57ee1e455592095faafa563aa9da41",
+ "extracted": "2026-11-25T00:47:51+0800",
+ "file_count": 15,
+ "total_bytes": 230432,
+ "files": [
+  {
+   "path": "qis_debugger.py",
+   "source_path": "qis_debugger.py",
+   "size": 37399,
+   "source_sha256": "f2e843feac59f3cca9c7a95581bc03acf60510ddf73560d44542372e3803a5e2",
+   "sha256": "f2e843feac59f3cca9c7a95581bc03acf60510ddf73560d44542372e3803a5e2"
+  },
+  {
+   "path": "qis_gdb.py",
+   "source_path": "qis_gdb.py",
+   "size": 15875,
+   "source_sha256": "9fe9a105a89b135cb1ded896ef7125be7510ef907e1484e0b1ed9bc26188adcc",
+   "sha256": "9fe9a105a89b135cb1ded896ef7125be7510ef907e1484e0b1ed9bc26188adcc"
+  },
+  {
+   "path": "qis_simulator.py",
+   "source_path": "qis_simulator.py",
+   "size": 52793,
+   "source_sha256": "c79d83bd66e2a4778e68a516f3a78ef2a2738720e8bc4056f401922d4e0c9ce1",
+   "sha256": "c79d83bd66e2a4778e68a516f3a78ef2a2738720e8bc4056f401922d4e0c9ce1"
+  },
+  {
+   "path": "qis_sim_v2.py",
+   "source_path": "qis_sim_v2.py",
+   "size": 46236,
+   "source_sha256": "03b9bf0a7df7fbf9f7a77f22b0b48049fc2e50b4bd086cdbcb776e8de364ae80",
+   "sha256": "03b9bf0a7df7fbf9f7a77f22b0b48049fc2e50b4bd086cdbcb776e8de364ae80"
+  },
+  {
+   "path": "qis_sim_v3_optimized.py",
+   "source_path": "qis_sim_v3_optimized.py",
+   "size": 21496,
+   "source_sha256": "3cfde8ff7bda9359e1d88840860c6055742a70bb52dc24e956bb289c4c1e441c",
+   "sha256": "3cfde8ff7bda9359e1d88840860c6055742a70bb52dc24e956bb289c4c1e441c"
+  },
+  {
+   "path": "qis_perf/analyzer.py",
+   "source_path": "qis_perf/analyzer.py",
+   "size": 9224,
+   "source_sha256": "af967bd8e814f3af50f606a966b1155d4fc17dc89643bc7d075e5f0f38ab125a",
+   "sha256": "af967bd8e814f3af50f606a966b1155d4fc17dc89643bc7d075e5f0f38ab125a"
+  },
+  {
+   "path": "qis_perf/baseline.py",
+   "source_path": "qis_perf/baseline.py",
+   "size": 1963,
+   "source_sha256": "3a7b14d7bb20593493252e45ab57461ccf1366020b662fca095098ae105f456b",
+   "sha256": "3a7b14d7bb20593493252e45ab57461ccf1366020b662fca095098ae105f456b"
+  },
+  {
+   "path": "qis_perf/hotspot.py",
+   "source_path": "qis_perf/hotspot.py",
+   "size": 2684,
+   "source_sha256": "769db784c03a997bce07358d375a183a9435b69b5134032b5e68df92e92ced81",
+   "sha256": "769db784c03a997bce07358d375a183a9435b69b5134032b5e68df92e92ced81"
+  },
+  {
+   "path": "qis_perf/README.md",
+   "source_path": "qis_perf/README.md",
+   "size": 5607,
+   "source_sha256": "903c62213b4affaa3b6795db8b53f6c831a8f56b2c5f0111e2edd60573b8859c",
+   "sha256": "903c62213b4affaa3b6795db8b53f6c831a8f56b2c5f0111e2edd60573b8859c"
+  },
+  {
+   "path": "qis_perf/report.py",
+   "source_path": "qis_perf/report.py",
+   "size": 3959,
+   "source_sha256": "dbfbaae037a93ce952dec1bcc4d2001c17590699314597cdcf47bb4068d88e7b",
+   "sha256": "dbfbaae037a93ce952dec1bcc4d2001c17590699314597cdcf47bb4068d88e7b"
+  },
+  {
+   "path": "qis_perf/__init__.py",
+   "source_path": "qis_perf/__init__.py",
+   "size": 951,
+   "source_sha256": "60a778aab4abda15111fb0de4af5b23d39df91e49a35e72ad9cf404f931198a9",
+   "sha256": "60a778aab4abda15111fb0de4af5b23d39df91e49a35e72ad9cf404f931198a9"
+  },
+  {
+   "path": "qis_perf/__main__.py",
+   "source_path": "qis_perf/__main__.py",
+   "size": 6419,
+   "source_sha256": "6c0417daeeb97fa23670f19e7e8c16ad5c1fa09239f7fe5de47bb21a1f324ad6",
+   "sha256": "6c0417daeeb97fa23670f19e7e8c16ad5c1fa09239f7fe5de47bb21a1f324ad6"
+  },
+  {
+   "path": "tests_qis_gdb/test_qis_gdb.py",
+   "source_path": "tests_qis_gdb/test_qis_gdb.py",
+   "size": 7096,
+   "source_sha256": "c31c630276dcb1e677b919d5806e800dd427f5b66eb828ee62b12d9ced2018c1",
+   "sha256": "c31c630276dcb1e677b919d5806e800dd427f5b66eb828ee62b12d9ced2018c1"
+  },
+  {
+   "path": "experiments/qis_perf_demo.py",
+   "source_path": "qis_perf_demo.py",
+   "size": 2678,
+   "source_sha256": "b3a1abac69c173e1387b8619307c8374117062c943840e45592803155e38c8d9",
+   "sha256": "24027eef93fcaf0a1165b474bd6690a1da08598ce86ebff3cf5fe15512e00396"
+  },
+  {
+   "path": "experiments/qis_wave_embedding.py",
+   "source_path": "qis_wave_embedding.py",
+   "size": 16052,
+   "source_sha256": "111f04650715789ab9cd87e9e79a299264f2100a118369ee5b40caae6415d920",
+   "sha256": "847316687e13325871a622fd42f5a5bf4ac076f3cfe47239b560073d2920ee6f"
+  }
+ ]
+}

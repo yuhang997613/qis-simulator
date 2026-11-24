@@ -1,0 +1,7 @@
+# Store bytes exactly; PROVENANCE hashes describe the checkout.
+* -text
+*.qis binary
+*.qis2 binary
+*.png binary
+*.pdf binary
+*.gds binary
