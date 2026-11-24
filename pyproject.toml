@@ -1,0 +1,12 @@
+# Tooling-only pyproject.
+#
+# This repository is used from the source tree: there is no installable
+# package layout (top-level modules plus the qis_perf package), so no
+# [project]/[build-system] table is declared. What lives here is the pytest
+# configuration, which pins the test root so `python -m pytest` behaves the
+# same locally and in CI.
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+testpaths = ["tests_qis_gdb"]
+addopts = "-ra"
