@@ -6,7 +6,7 @@ Cycle-level simulators, a GDB-style debugger, a disassembler and performance
 counters for the **QIS** instruction set (quantum / wavefield / MoE / tunnelling
 opcodes). Pure Python, no build step, runs from a checkout.
 
-> One repository, one subproject. Extracted from the WeaveSummer monorepo at
+> One repository, one subproject — part of the [open research portfolio](https://github.com/yuhang997613/research-portfolio). Extracted from the WeaveSummer monorepo at
 > commit `a68ec4a0ce57ee1e455592095faafa563aa9da41`; every exported file's hash
 > is pinned in [PROVENANCE.json](PROVENANCE.json).
 
